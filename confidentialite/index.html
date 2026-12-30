@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prima — confidentialité</title>
+<meta name="description" content="Ce que l'app Prima collecte, pourquoi, combien de temps, et comment tout supprimer.">
+<style>
+  :root { --fond: #F7F8F2; --encre: #182D27; --gris: #63756D; --vert: #237A57; --foret: #173E31; --citron: #D5EF82; --ligne: #DDE3D8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fond); color: var(--encre);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px 16px 48px; }
+  main { max-width: 720px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+  header img { width: 48px; height: 48px; border-radius: 14px; }
+  h1 { font-size: 26px; margin: 0; letter-spacing: -0.5px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; color: var(--foret); }
+  p, li { font-size: 15px; line-height: 23px; }
+  .date { color: var(--gris); font-size: 13px; margin: 0 0 16px; }
+  .a-faire { background: #FFF1C2; border-radius: 4px; padding: 0 4px; }
+  .tableau { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 20px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--ligne); }
+  th { color: var(--foret); }
+  a { color: var(--vert); }
+  .encart { background: #fff; border: 1px solid var(--ligne); border-radius: 14px; padding: 4px 16px; }
+</style>
+</head>
+<body>
+<main>
+<header><img src="../icon.png" alt=""><h1>Confidentialité de Prima</h1></header>
+<p class="date">Mise à jour : 30 décembre 2026</p>
+
+<h2>Qui sommes-nous</h2>
+<p>L'application Prima est éditée par <strong>Prima</strong>.
+Questions sur tes données, ou demande de suppression : <a href="mailto:primarocapp@gmail.com">primarocapp@gmail.com</a>.</p>
+
+<h2>Ce que fait Prima</h2>
+<p>Prima compare les prix de produits vendus au Maroc dans <strong>quatre enseignes de courses</strong>
+(Marjane, Carrefour, Aswak Assalam et U Express) et dans <strong>sept parapharmacies en ligne</strong>
+(Cote Para, Atelier Para, Univers Para Discount, ParaSmart, Beauty Market, Label Para et Para Didoucha).
+Elle montre les promotions, aide à préparer un panier de courses que tu peux partager avec ta famille,
+et propose un jeu sur les prix, « Devine le prix », avec un classement.</p>
+<p><strong>Il n'y a pas de compte</strong> : ni e-mail, ni mot de passe, ni numéro de téléphone.
+Certaines fonctions créent des identifiants tirés au hasard et gardent des informations sur notre
+serveur, décrites ci-dessous.</p>
+
+<h2>Ce qui reste sur ton téléphone</h2>
+<p>Restent sur le téléphone, dans le stockage de l'app : tes favoris, ton historique de scans, tes points,
+tes badges et ta progression, la ville que tu choisis, ta langue, tes réglages de notifications, ta liste
+de courses personnelle, et une copie des relevés de prix pour l'utiliser hors connexion.</p>
+<p>La clé de ton panier partagé, ton identifiant de jeu et ton identifiant de notification sont gardés
+dans le stockage sécurisé du téléphone. Rien de tout cela n'est envoyé en bloc à nos serveurs.</p>
+
+<h2>Ce qui part vers nos serveurs</h2>
+<p>Notre base de données et nos fichiers sont hébergés par Supabase.</p>
+<div class="tableau"><table>
+<tr><th>Quand</th><th>Ce qui part</th><th>Pourquoi</th><th>Combien de temps</th></tr>
+<tr><td>Tu cherches un produit ou tu scannes un code-barres</td><td>Le texte tapé, ou le code-barres</td><td>Trouver le produit et ses prix</td><td>La recherche n'est pas enregistrée. Un code que nous ne connaissons pas est gardé seul, avec le motif ; rien ne te relie à lui</td></tr>
+<tr><td>Tu ouvres une fiche produit</td><td>Le code du produit</td><td>Compter les vues de chaque produit</td><td>Un compteur total par produit ; rien ne te relie à lui</td></tr>
+<tr><td>Tu joues à « Devine le prix »</td><td>Un identifiant de joueur créé sur ton téléphone, le surnom que tu choisis (facultatif), le prix que tu proposes et ton score</td><td>Le classement : ton surnom et ton score sont visibles des autres joueurs</td><td>Jusqu'à ce que tu supprimes tes données, ou effacés automatiquement après 12 mois sans jouer</td></tr>
+<tr><td>Tu partages un panier avec ta famille</td><td>Le prénom que tu donnes, les articles (nom, marque, quantité, cochés), le magasin où un article manquait, « en course » et le magasin choisi, les demandes entre membres, le petit mot du panier prêt, l'historique des actions</td><td>Synchroniser le panier ; les autres membres voient tout cela</td><td>Tant que tu restes dans le panier, et au plus 12 mois sans l'ouvrir. L'historique ne garde que les 50 dernières actions du panier</td></tr>
+<tr><td>Tu actives les notifications du panier</td><td>L'identifiant de notification de ton téléphone</td><td>Prévenir les autres membres, par exemple quand un panier est prêt</td><td>Tant que tu restes dans le panier</td></tr>
+<tr><td>Tu envoies une contribution (« Aide-nous »)</td><td>Ce que tu remplis : code-barres, nom, marque, quantité, prix, magasin, ville, et une photo si tu en ajoutes une</td><td>Compléter ou corriger une fiche produit</td><td>Gardée sur notre serveur ; rien ne te relie à elle. Pour la faire retirer, écris-nous</td></tr>
+<tr><td>Tu confirmes ou contestes qu'un code-barres correspond à un produit</td><td>Le code-barres et le produit</td><td>Corriger les liens entre codes-barres et produits</td><td>Rien ne te relie à ce choix</td></tr>
+<tr><td>L'app rencontre une erreur</td><td>Le message d'erreur, l'écran, la version de l'app et d'Android, et un numéro de rapport tiré au hasard</td><td>Corriger les plantages</td><td>90 jours, puis effacé chaque nuit</td></tr>
+<tr><td>Tu utilises l'app (statistiques anonymes)</td><td>Des nombres : app ouverte ce jour-là, première ouverture, retour après 7 jours, écrans visités, nombre de scans et de scans trouvés ; avec le jour et un numéro d'envoi tiré au hasard, différent à chaque fois</td><td>Savoir si l'app sert et ce qu'il faut améliorer</td><td>Nous gardons seulement des totaux par jour, sans limite de durée ; rien ne te relie à eux. Le numéro d'envoi est effacé au bout d'environ 35 jours</td></tr>
+</table></div>
+<p><strong>Erreurs.</strong> Avant l'envoi, l'app masque les adresses e-mail, les numéros de téléphone, les identifiants
+et les textes entre guillemets du message d'erreur et de la pile d'appels.</p>
+<p><strong>Statistiques anonymes.</strong> Ton téléphone fait ses comptes lui-même et n'envoie que ces nombres : ni identifiant de ton téléphone, ni produit, ni code-barres, ni ville. Nous ne pouvons pas suivre une personne. Tu peux les refuser : Menu › Paramètres › Confidentialité et données › Statistiques anonymes. Rien n'est alors compté ni envoyé, et ce choix reste gardé sur ton téléphone même si tu supprimes tes données.</p>
+<p><strong>Photos.</strong> Le scan lit le code-barres sur le téléphone : l'image de la caméra n'est pas envoyée.
+Seule la photo que tu choisis d'ajouter à une contribution part vers notre stockage. Avant l'envoi, elle est
+réduite et on lui retire ses informations cachées, dont la position GPS. Évite d'y faire figurer des personnes.
+Tu peux contribuer sans photo.</p>
+<p><strong>Pas de position, pas de micro.</strong> Prima ne demande pas la position du téléphone. La ville
+choisie sert à afficher les bons magasins ; elle n'est envoyée chez nous que si tu l'indiques dans une
+contribution. Prima n'utilise pas le micro.</p>
+<p><strong>En arrière-plan.</strong> Si tu actives les notifications des favoris ou du panier, Prima vérifie de
+temps en temps, même fermée, les prix de tes favoris, le panier partagé et l'état de tes contributions.
+Ces vérifications n'envoient que ce qu'il faut pour répondre.</p>
+
+<h2>Les autres services qui reçoivent des informations</h2>
+<ul>
+<li><strong>Expo</strong> envoie les notifications du panier. Il reçoit l'identifiant de notification de ton
+téléphone et le texte de la notification (par exemple le prénom de la personne qui a préparé le panier et le
+nombre d'articles). Les notifications passent par Firebase Cloud Messaging, service de Google. À chaque
+ouverture, l'app demande à Expo s'il existe une mise à jour : elle envoie la version de l'app, le canal de
+mise à jour et un identifiant d'installation tiré au hasard.</li>
+<li><strong>Open Food Facts, Open Beauty Facts et Open Products Facts</strong> : quand tu scannes un code que
+nous ne connaissons pas, l'app interroge ces trois bases pour l'identifier. Elles reçoivent le code-barres et
+l'adresse IP du téléphone. Leurs propres règles s'appliquent.</li>
+<li><strong>Les sites de promotions d'Aswak</strong> (aswakdrive.com et aswakdelivery.com) : l'app lit les
+promotions d'Aswak sur nos serveurs, relevées le jour ; elle ne lit leur site directement que si notre copie manque. Dans ce seul cas, ils reçoivent l'adresse IP du téléphone.</li>
+<li><strong>Les catalogues en images de l'accueil</strong> : quand nous n'avons pas de relevé de nuit pour une
+enseigne, l'app lit son catalogue directement sur le site de BIM, de Marjane (ou sur depenseless.com si le site
+de Marjane ne répond pas), de Carrefour, d'Aswak Assalam, et sur depenseless.com pour Kazyon et Atacadão.
+Depenseless.com est un agrégateur de catalogues, non officiel. Ces sites reçoivent l'adresse IP du téléphone.</li>
+<li><strong>Les images des produits</strong> : quand une photo s'affiche, le téléphone la charge depuis son
+adresse. La plupart des photos sont copiées sur notre stockage (Supabase). Les autres restent chez leur site
+d'origine : certaines photos Carrefour sont chez Google (Google Cloud Storage), certaines photos Marjane chez
+Cloudinary, les photos des parapharmacies sur leur site, et d'autres sur des sites partenaires. Ces hébergeurs
+reçoivent l'adresse IP du téléphone à chaque chargement.</li>
+<li><strong>GitHub</strong> héberge le site des liens partagés et ces pages (GitHub Pages) : GitHub reçoit
+l'adresse IP de qui les ouvre. Une copie chiffrée de notre base est aussi gardée chaque semaine dans une version
+de notre dépôt GitHub, pendant environ 27 jours. Seul l'éditeur peut la déchiffrer.</li>
+<li><strong>Les autres membres de ton panier</strong> voient ce que tu y partages. Ne donne ton code d'invitation
+qu'aux personnes que tu veux inviter ; il expire au bout de 48 heures.
+<strong>Les autres joueurs</strong> voient ton surnom et tes scores au classement.</li>
+</ul>
+<p>Prima ne contient ni publicité, ni pisteur, ni outil de mesure d'audience d'une autre société. Elle compte seulement son propre usage, de façon anonyme (voir « Statistiques anonymes »). Nous ne vendons aucune donnée.
+Comme tout service en ligne, nos hébergeurs gardent des journaux techniques (adresse IP, heure de la requête) :
+7 jours chez Supabase ; chez les autres, selon leurs propres règles.</p>
+
+<h2 id="supprimer">Supprimer tes données</h2>
+<div class="encart">
+<p><strong>Dans l'app</strong> : Menu (bouton « Ouvrir le menu », en haut de l'accueil) › Paramètres ›
+Confidentialité et données › <strong>Supprimer mes données</strong>. L'app demande deux confirmations.</p>
+<p>Cela efface tout de suite sur nos serveurs ton joueur et tous tes scores ; ta place dans le panier partagé
+(ton prénom, ton identifiant de notification et l'historique de tes actions) ; le panier entier si tu en étais le
+dernier membre. Puis toutes les données de Prima sur ce téléphone. Si le serveur ne répond pas, rien n'est
+effacé et l'app te le dit.</p>
+<p>Déjà désinstallé ? <a href="../suppression/">Fais ta demande ici</a>.</p>
+</div>
+<p>Ce qui reste, et pourquoi : les contributions et les compteurs de vues, que rien ne relie à toi (écris-nous
+pour faire retirer une contribution ou une photo) ; et les lignes d'historique écrites par un autre membre du
+panier, qui peuvent citer ton prénom (une demande qui t'était adressée, ou « X a quitté le panier »). Ces lignes
+disparaissent avec les 50 actions suivantes du panier, ou quand le panier est vidé de ses membres.</p>
+<p>Même sans demande, un joueur sans partie depuis 12 mois et un membre absent de son panier depuis 12 mois sont
+effacés automatiquement, chaque nuit. Les rapports d'erreur sont effacés au bout de 90 jours.</p>
+<p>Désinstaller l'app efface le téléphone, <strong>pas</strong> nos serveurs : supprime tes données avant.
+Désactiver les notifications n'est pas une suppression.</p>
+
+<h2>Prix et sources</h2>
+<p>Prima est indépendante. Elle n'est affiliée à aucune enseigne ni à aucune parapharmacie. Les prix et promotions
+sont relevés en ligne et peuvent différer du prix en rayon. Certaines fiches viennent d'Open Food Facts, Open
+Beauty Facts et Open Products Facts (licence ODbL, images sous licences Creative Commons).</p>
+
+<h2>Public</h2>
+<p>Prima s'adresse aux personnes de 18 ans et plus, qui font les courses du foyer.</p>
+
+<h2>Modifications</h2>
+<p>Toute modification sera publiée sur cette page, avec sa date.</p>
+</main>
+</body>
+</html>
